@@ -13,6 +13,11 @@ var goldhenVersions = [
     "fw": ["9.xx","8.xx","7.xx"]
   },
   {
+    "value": "v1.00",
+    "text": "v1.00 - 8 Dec 2026",
+    "fw": ["9.xx","8.xx","7.xx"]
+  },
+  {
     "value": "v2.4b18.13",
     "text": "v2.4b18.13 - 2 Nov 2026",
     "fw": ["9.xx","8.xx","7.xx"]
