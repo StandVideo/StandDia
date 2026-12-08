@@ -20,6 +20,7 @@ var menuData = {
         "Icon": "<img src=\"img/hen.svg\">",
         "FW": ["9.xx","8.xx","7.xx"]
       },
+      {
         "PL-Title": "nexHEN",
         "PL-Bin": "nexHEN-PS4.bin",
         "PL-Ver": "XxJokerxX",
