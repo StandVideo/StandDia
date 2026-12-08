@@ -20,10 +20,9 @@ var menuData = {
         "Icon": "<img src=\"img/hen.svg\">",
         "FW": ["9.xx","8.xx","7.xx"]
       },
-              "PL-Title": "nexHEN",
+        "PL-Title": "nexHEN",
         "PL-Bin": "nexHEN-PS4.bin",
         "PL-Ver": "XxJokerxX",
-        "PL-Desc": "<b>* PRESS R1 TO CHANGE VERSION *<br>* PRESS L1 TO SET AutoLoad After Exploit ON/OFF *</b><br>Homebrew Enabler, Enable Debug Settings, PSVR Support,<br>External HDD Support, Remote PKG Installer Support,<br>Full Rest Mode Support, Debug Trophies Support, Enable UART,<br>Enable Blocked Screenshots, FTP Server on port 2121,<br>BinLoader Server on port 9090.",
         "Icon": "<img src=\"img/hen.svg\">",
         "FW": ["9.xx","8.xx","7.xx"]
       },
